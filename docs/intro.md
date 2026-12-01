@@ -32,7 +32,7 @@ Examples of functionality added as plugins:
 
 - [LSP] (implementing Language Server Protocol support for intellisense)
 - [EditorConfig]
-- [Ghostty Terminal] (integrated terminal tabs and bottom drawer)
+- [Terminal] or [Ghostty Terminal] (integrated terminal tabs and bottom drawer)
 - [Code Formatters]
 - [Source Control Management] (Git and Fossil)
 - and more (https://github.com/pragtical/plugins)...
@@ -215,6 +215,7 @@ local or remote images.
 [SDL_Image]:                 https://github.com/libsdl-org/SDL_image/
 [LSP]:                       /docs/plugins/lsp
 [EditorConfig]:              /plugins?plugin=editorconfig
+[Terminal]:                  /plugins?plugin=terminal
 [Ghostty Terminal]:          /plugins?plugin=ghostty
 [Code Formatters]:           /plugins?plugin=formatter
 [Source Control Management]: /docs/plugins/scm

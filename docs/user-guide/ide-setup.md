@@ -59,29 +59,36 @@ Snippets can easily be added by following the [official guide][4].
 
 ## Integrated Terminal
 
-[Ghostty Terminal](/plugins?plugin=ghostty) is preferred over the older
-[terminal plugin](/plugins?plugin=terminal) for better compatibility with terminal
-applications. Powered by libghostty-vt, it provides terminal tabs and a bottom
-drawer that follow the editor's color theme.
+[Terminal](/plugins?plugin=terminal) provides terminal tabs and a bottom drawer
+for running shells and terminal applications inside Pragtical. It supports
+theme-aware colors, 256-color and RGB output, and box and block symbol rendering
+for continuous borders and progress bars.
 
-Install `ghostty` from **Tools > Plugin Manager**, or use the bundled command-line
+Install `terminal` from **Tools > Plugin Manager**, or use the bundled command-line
 plugin manager:
 
 ```sh
-pragtical pm install ghostty
+pragtical pm install terminal
 ```
 
 Restart Pragtical after installation. Press <kbd>Alt</kbd>+<kbd>T</kbd> to show or
-hide the drawer, or run **Ghostty: Open Tab** from the command palette to open a
+hide the drawer, or run **Terminal: Open Tab** from the command palette to open a
 terminal tab. New sessions start in the current project directory; hiding the
 drawer keeps its shell running.
 
-Open **Settings > Plugins > Ghostty Terminal** to choose your shell and configure
-the drawer, scrollback, and other options.
+Open **Settings > Plugins > Terminal** to choose your shell and configure
+scrollback, fonts, and rendering options. See the
+[Terminal documentation](https://github.com/pragtical/terminal#readme) for
+additional shortcuts and configuration details.
 
-Ghostty requires Pragtical built with LuaJIT and SDL3. See the
-[plugin documentation](https://github.com/pragtical/ghostty#readme) for supported
-platforms, additional shortcuts, and configuration options.
+[Ghostty Terminal](/plugins?plugin=ghostty) is an alternative implementation
+powered by libghostty-vt. It also provides theme-aware terminal tabs and a
+bottom drawer, and requires Pragtical built with LuaJIT and SDL3. To use it
+instead, install `ghostty` from **Tools > Plugin Manager** or run
+`pragtical pm install ghostty`, then restart Pragtical. Its settings are under
+**Settings > Plugins > Ghostty Terminal**; see the
+[Ghostty documentation](https://github.com/pragtical/ghostty#readme) for supported
+platforms and usage.
 
 ## Version Control
 

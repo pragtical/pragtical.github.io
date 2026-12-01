@@ -11,14 +11,15 @@ Check out the [lsp] plugin.
 
 #### Where is the integrated terminal?
 
-We recommend [Ghostty Terminal][ghostty] over the older [terminal] plugin for
-better compatibility with terminal applications. It uses libghostty-vt and
-provides terminal tabs and a bottom drawer. Install `ghostty` from **Tools >
-Plugin Manager**, then restart Pragtical.
+Install the [Terminal][terminal] plugin (`terminal`) from **Tools > Plugin
+Manager**, then restart Pragtical. It provides terminal tabs and a bottom
+drawer, with colors that follow the editor theme. Press <kbd>Alt</kbd>+<kbd>T</kbd>
+to show or hide the drawer.
 
-Ghostty requires Pragtical built with LuaJIT and SDL3. See the
+[Ghostty Terminal][ghostty] is an alternative powered by libghostty-vt; it
+requires Pragtical built with LuaJIT and SDL3. See the
 [IDE setup guide](/docs/user-guide/ide-setup#integrated-terminal) for installation
-and usage.
+and usage of both plugins.
 
 #### Tabs and indent size?
 
