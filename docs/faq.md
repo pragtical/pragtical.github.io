@@ -65,11 +65,14 @@ should also compile with latest versions of Lua 5.4
 
 #### Vim mode?
 
-You need the [vibe] plugin.
+Install the [Modal][modal] plugin (`modal`) from **Tools > Plugin Manager**,
+then restart Pragtical. It starts with the Vi preset: press <kbd>i</kbd> to
+enter insert mode and <kbd>Escape</kbd> to return to normal mode. You can choose
+another preset under **Settings > Plugins > Modal > Preset**.
 
 
 [lsp]:                  https://github.com/pragtical/lsp
 [ghostty]:              https://github.com/pragtical/ghostty
 [terminal]:             https://github.com/pragtical/terminal
 [autowrap]:             https://github.com/pragtical/plugins/blob/master/plugins/autowrap.lua?raw=1
-[vibe]:                 https://github.com/pragtical/vibe
+[modal]:                https://github.com/pragtical/modal
