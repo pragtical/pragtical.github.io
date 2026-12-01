@@ -188,23 +188,22 @@
     <path id="glyph101" d="M493 227Q493 156 464.5 101.5Q436 47 387.5 17.5Q339 -12 280 -12Q163 -12 109.0 74.5Q55 161 55 314Q55 423 85.5 505.5Q116 588 173.0 633.5Q230 679 308 679Q384 679 446 638L410 577Q363 606 307 606Q235 606 193.0 537.0Q151 468 147 352Q209 440 308 440Q359 440 401.0 416.0Q443 392 468.0 344.0Q493 296 493 227ZM400 224Q400 367 292 367Q248 367 211.0 342.5Q174 318 148 275Q151 165 182.5 113.0Q214 61 280 61Q338 61 369.0 105.0Q400 149 400 224Z" />
     <path id="glyph102" d="M613 711 677 669 214 -31 150 11ZM370 510Q370 433 324.5 387.0Q279 341 207 341Q136 341 90.5 387.0Q45 433 45 510Q45 587 90.5 633.0Q136 679 207 679Q279 679 324.5 633.0Q370 587 370 510ZM126 510Q126 464 144.5 433.5Q163 403 207 403Q288 403 288 510Q288 556 270.0 586.5Q252 617 207 617Q163 617 144.5 587.0Q126 557 126 510ZM781 157Q781 80 736.0 34.0Q691 -12 619 -12Q547 -12 501.5 34.0Q456 80 456 157Q456 234 501.5 280.0Q547 326 619 326Q691 326 736.0 280.0Q781 234 781 157ZM538 157Q538 111 556.5 80.5Q575 50 619 50Q700 50 700 157Q700 203 682.0 233.0Q664 263 619 263Q575 263 556.5 233.5Q538 204 538 157Z" />
     <clipPath id="clip27">
-      <rect x="793" y="1016" width="1127" height="64" />
+      <rect x="908" y="1016" width="1012" height="64" />
     </clipPath>
-    <path id="glyph103" d="M571 83V189Q571 197 566.0 202.0Q561 207 554 207H446Q439 207 434.0 202.0Q429 197 429 189V83Q429 75 434.0 70.0Q439 65 446 64H554Q561 64 566.0 70.0Q571 76 571 83ZM570 291 580 548Q580 554 575 558Q568 564 561 564H439Q433 564 425 558Q420 554 420 546L429 291Q429 286 435.0 282.0Q441 278 448 279H551Q559 279 565.0 282.0Q571 285 570 291ZM563 813 991 27Q1011 -8 990 -43Q981 -60 964.0 -69.0Q947 -78 929 -79H71Q53 -79 36.0 -69.0Q19 -59 10 -43Q-11 -8 9 27L438 813Q447 830 464.0 840.0Q481 850 500.0 850.0Q519 850 536.0 840.0Q553 830 563 813Z" />
-    <path id="glyph104" d="M1143 -7V-79H0V779H71V-7ZM1071 689V447Q1071 435 1061.0 430.0Q1051 425 1041 434L973 502L620 149Q614 143 607.0 143.0Q600 143 594 149L464 279L232 46L125 154L452 480Q457 486 464.0 486.0Q471 486 477 480L607 350L866 609L799 677Q790 685 794.0 696.0Q798 707 811 707H1054Q1061 707 1066.0 702.0Q1071 697 1071 689Z" />
-    <path id="glyph105" d="M323 669V0H231V571L75 476L35 541L242 669Z" />
-    <path id="glyph106" d="M572 221Q572 152 543.5 99.5Q515 47 460.5 17.5Q406 -12 330 -12Q215 -12 152.5 51.5Q90 115 90 221V689H185V228Q185 148 221.0 108.0Q257 68 330 68Q404 68 440.0 107.5Q476 147 476 228V689H572Z" />
-    <path id="glyph107" d="M195 689V83H478L467 0H100V689Z" />
-    <path id="glyph108" d="M195 689V0H100V689Z" />
-    <path id="glyph109" d="M583 0H456L176 585Q182 516 185.5 457.5Q189 399 189 316V0H100V689H224L507 103Q504 129 499.0 194.0Q494 259 494 313V689H583Z" />
-    <path id="glyph110" d="M291 519V369H437V293H291V144H207V293H62V369H207V519Z" />
-    <path id="glyph111" d="M503 334Q503 166 446.5 77.0Q390 -12 279 -12Q168 -12 111.5 77.0Q55 166 55 334Q55 502 111.5 590.5Q168 679 279 679Q390 679 446.5 590.5Q503 502 503 334ZM151 334Q151 190 182.5 125.5Q214 61 279 61Q343 61 375.0 125.5Q407 190 407 334Q407 477 375.0 541.5Q343 606 279 606Q214 606 182.5 542.0Q151 478 151 334Z" />
-    <path id="glyph112" d="M337 807 415 789 184 -104 105 -85Z" />
-    <path id="glyph113" d="M217 288Q199 300 187.0 306.0Q175 312 163 312Q124 312 91 258L35 287Q85 384 172 384Q200 384 221.0 375.0Q242 366 270 348Q290 335 302.5 329.0Q315 323 328 323Q349 323 367.0 336.5Q385 350 398 371L453 341Q406 250 319 250Q290 250 268.5 259.5Q247 269 217 288Z" />
+    <path id="glyph103" d="M1143 -7V-79H0V779H71V-7ZM1071 689V447Q1071 435 1061.0 430.0Q1051 425 1041 434L973 502L620 149Q614 143 607.0 143.0Q600 143 594 149L464 279L232 46L125 154L452 480Q457 486 464.0 486.0Q471 486 477 480L607 350L866 609L799 677Q790 685 794.0 696.0Q798 707 811 707H1054Q1061 707 1066.0 702.0Q1071 697 1071 689Z" />
+    <path id="glyph104" d="M323 669V0H231V571L75 476L35 541L242 669Z" />
+    <path id="glyph105" d="M572 221Q572 152 543.5 99.5Q515 47 460.5 17.5Q406 -12 330 -12Q215 -12 152.5 51.5Q90 115 90 221V689H185V228Q185 148 221.0 108.0Q257 68 330 68Q404 68 440.0 107.5Q476 147 476 228V689H572Z" />
+    <path id="glyph106" d="M195 689V83H478L467 0H100V689Z" />
+    <path id="glyph107" d="M195 689V0H100V689Z" />
+    <path id="glyph108" d="M583 0H456L176 585Q182 516 185.5 457.5Q189 399 189 316V0H100V689H224L507 103Q504 129 499.0 194.0Q494 259 494 313V689H583Z" />
+    <path id="glyph109" d="M291 519V369H437V293H291V144H207V293H62V369H207V519Z" />
+    <path id="glyph110" d="M503 334Q503 166 446.5 77.0Q390 -12 279 -12Q168 -12 111.5 77.0Q55 166 55 334Q55 502 111.5 590.5Q168 679 279 679Q390 679 446.5 590.5Q503 502 503 334ZM151 334Q151 190 182.5 125.5Q214 61 279 61Q343 61 375.0 125.5Q407 190 407 334Q407 477 375.0 541.5Q343 606 279 606Q214 606 182.5 542.0Q151 478 151 334Z" />
+    <path id="glyph111" d="M337 807 415 789 184 -104 105 -85Z" />
+    <path id="glyph112" d="M217 288Q199 300 187.0 306.0Q175 312 163 312Q124 312 91 258L35 287Q85 384 172 384Q200 384 221.0 375.0Q242 366 270 348Q290 335 302.5 329.0Q315 323 328 323Q349 323 367.0 336.5Q385 350 398 371L453 341Q406 250 319 250Q290 250 268.5 259.5Q247 269 217 288Z" />
     <clipPath id="clip28">
       <rect x="1017" y="508" width="480" height="385" />
     </clipPath>
-    <path id="glyph114" d="M1448 1401Q1349 1406 1277.5 1345.5Q1206 1285 1195 1186L1162 851H1492V614H1140L1090 20Q1068 -178 925.0 -299.0Q782 -420 584 -409Q463 -398 372.0 -337.5Q281 -277 221 -189L397 -13Q419 -79 474.0 -123.0Q529 -167 600 -173Q699 -178 770.5 -117.5Q842 -57 853 42L908 614H556V851H925L958 1208Q980 1406 1123.0 1527.0Q1266 1648 1464 1637Q1585 1626 1676.0 1565.5Q1767 1505 1827 1417L1651 1241Q1629 1307 1574.0 1351.0Q1519 1395 1448 1401Z" />
+    <path id="glyph113" d="M1448 1401Q1349 1406 1277.5 1345.5Q1206 1285 1195 1186L1162 851H1492V614H1140L1090 20Q1068 -178 925.0 -299.0Q782 -420 584 -409Q463 -398 372.0 -337.5Q281 -277 221 -189L397 -13Q419 -79 474.0 -123.0Q529 -167 600 -173Q699 -178 770.5 -117.5Q842 -57 853 42L908 614H556V851H925L958 1208Q980 1406 1123.0 1527.0Q1266 1648 1464 1637Q1585 1626 1676.0 1565.5Q1767 1505 1827 1417L1651 1241Q1629 1307 1574.0 1351.0Q1519 1395 1448 1401Z" />
     <clipPath id="clip29">
       <rect x="1089" y="515" width="262" height="53" />
     </clipPath>
@@ -220,43 +219,42 @@
     <clipPath id="clip33">
       <rect x="1089" y="727" width="262" height="53" />
     </clipPath>
-    <path id="glyph115" d="M187 750V0H95V739ZM490 527 296 294 512 0H402L193 288L387 527Z" />
-    <path id="glyph116" d="M306 -3Q275 -95 219.5 -148.5Q164 -202 61 -213L51 -141Q103 -132 134.0 -115.0Q165 -98 183.5 -71.5Q202 -45 218 0H187L10 527H108L249 67L387 527H482Z" />
+    <path id="glyph114" d="M187 750V0H95V739ZM490 527 296 294 512 0H402L193 288L387 527Z" />
+    <path id="glyph115" d="M306 -3Q275 -95 219.5 -148.5Q164 -202 61 -213L51 -141Q103 -132 134.0 -115.0Q165 -98 183.5 -71.5Q202 -45 218 0H187L10 527H108L249 67L387 527H482Z" />
     <clipPath id="clip34">
       <rect x="1086" y="780" width="268" height="53" />
     </clipPath>
     <clipPath id="clip35">
       <rect x="338" y="508" width="672" height="483" />
     </clipPath>
-    <path id="glyph117" d="M140 290V370H460V290Z" />
-    <path id="glyph118" d="M85 65V152L395 304Q414 313 430.5 319.5Q447 326 455 328Q446 330 429.0 337.0Q412 344 395 352L85 505V595L515 380V280Z" />
-    <path id="glyph119" d="M50 0 240 730H361L550 0H459L411 194H190L142 0ZM208 270H392L336 495Q320 559 311.0 602.0Q302 645 300 658Q298 645 289.0 602.0Q280 559 264 496Z" />
-    <path id="glyph120" d="M178 -180 259 34 54 550H151L281 210Q289 190 296.0 168.0Q303 146 306 130Q309 146 316.0 168.0Q323 190 330 210L451 550H546L272 -180Z" />
-    <path id="glyph121" d="M325 -180Q240 -180 177.0 -144.5Q114 -109 79.5 -43.5Q45 22 45 110V450Q45 585 117.0 662.5Q189 740 315 740Q429 740 494.5 674.5Q560 609 560 495V224Q560 146 517.0 100.5Q474 55 400 55Q327 55 283.5 99.0Q240 143 240 214V330Q240 404 275.0 444.5Q310 485 374 485Q415 485 442.0 469.0Q469 453 478 425H480V495Q480 580 437.5 625.0Q395 670 315 670Q225 670 175.0 612.0Q125 554 125 450V110Q125 10 178.5 -47.5Q232 -105 325 -105H435V-180ZM400 122Q438 122 459.0 146.5Q480 171 480 214V331Q480 375 459.0 398.5Q438 422 400 422Q362 422 341.0 398.0Q320 374 320 330V214Q320 171 341.0 146.5Q362 122 400 122Z" />
-    <path id="glyph122" d="M0 290V370H600V290Z" />
-    <path id="glyph123" d="M300 -10Q202 -10 145.0 47.0Q88 104 88 210V520Q88 626 145.0 683.0Q202 740 300 740Q398 740 455.0 683.0Q512 626 512 521V210Q512 104 455.0 47.0Q398 -10 300 -10ZM300 71Q359 71 390.5 104.5Q422 138 422 200V530Q422 592 390.5 625.5Q359 659 300 659Q242 659 210.0 625.5Q178 592 178 530V200Q178 138 210.0 104.5Q242 71 300 71Z" />
-    <path id="glyph124" d="M92 0V730H281Q352 730 403.5 703.0Q455 676 483.5 627.0Q512 578 512 511V220Q512 153 483.5 103.5Q455 54 403.5 27.0Q352 0 281 0ZM182 80H281Q347 80 384.5 117.0Q422 154 422 220V511Q422 576 384.5 613.0Q347 650 281 650H182Z" />
-    <path id="glyph125" d="M121 0 31 550H109L165 162Q168 140 171.0 113.5Q174 87 175 70Q177 87 179.5 113.5Q182 140 186 162L255 550H345L414 162Q418 140 421.5 113.5Q425 87 426 70Q428 87 431.0 113.5Q434 140 437 162L495 550H569L475 0H376L313 380Q309 408 305.5 439.5Q302 471 300 488Q299 471 295.0 439.5Q291 408 286 380L220 0Z" />
-    <path id="glyph126" d="M90 0V90L398 468H98V550H499V460L185 82H510V0Z" />
+    <path id="glyph116" d="M140 290V370H460V290Z" />
+    <path id="glyph117" d="M85 65V152L395 304Q414 313 430.5 319.5Q447 326 455 328Q446 330 429.0 337.0Q412 344 395 352L85 505V595L515 380V280Z" />
+    <path id="glyph118" d="M308 -10Q208 -10 150.0 46.0Q92 102 92 200V530Q92 628 150.0 684.0Q208 740 308 740Q406 740 464.0 683.5Q522 627 522 530H432Q432 592 399.5 625.5Q367 659 308 659Q249 659 215.5 625.5Q182 592 182 530V200Q182 138 215.5 104.5Q249 71 308 71Q367 71 399.5 104.5Q432 138 432 200H522Q522 103 464.0 46.5Q406 -10 308 -10Z" />
+    <path id="glyph119" d="M325 -180Q240 -180 177.0 -144.5Q114 -109 79.5 -43.5Q45 22 45 110V450Q45 585 117.0 662.5Q189 740 315 740Q429 740 494.5 674.5Q560 609 560 495V224Q560 146 517.0 100.5Q474 55 400 55Q327 55 283.5 99.0Q240 143 240 214V330Q240 404 275.0 444.5Q310 485 374 485Q415 485 442.0 469.0Q469 453 478 425H480V495Q480 580 437.5 625.0Q395 670 315 670Q225 670 175.0 612.0Q125 554 125 450V110Q125 10 178.5 -47.5Q232 -105 325 -105H435V-180ZM400 122Q438 122 459.0 146.5Q480 171 480 214V331Q480 375 459.0 398.5Q438 422 400 422Q362 422 341.0 398.0Q320 374 320 330V214Q320 171 341.0 146.5Q362 122 400 122Z" />
+    <path id="glyph120" d="M0 290V370H600V290Z" />
+    <path id="glyph121" d="M300 -10Q202 -10 145.0 47.0Q88 104 88 210V520Q88 626 145.0 683.0Q202 740 300 740Q398 740 455.0 683.0Q512 626 512 521V210Q512 104 455.0 47.0Q398 -10 300 -10ZM300 71Q359 71 390.5 104.5Q422 138 422 200V530Q422 592 390.5 625.5Q359 659 300 659Q242 659 210.0 625.5Q178 592 178 530V200Q178 138 210.0 104.5Q242 71 300 71Z" />
+    <path id="glyph122" d="M92 0V730H281Q352 730 403.5 703.0Q455 676 483.5 627.0Q512 578 512 511V220Q512 153 483.5 103.5Q455 54 403.5 27.0Q352 0 281 0ZM182 80H281Q347 80 384.5 117.0Q422 154 422 220V511Q422 576 384.5 613.0Q347 650 281 650H182Z" />
+    <path id="glyph123" d="M121 0 31 550H109L165 162Q168 140 171.0 113.5Q174 87 175 70Q177 87 179.5 113.5Q182 140 186 162L255 550H345L414 162Q418 140 421.5 113.5Q425 87 426 70Q428 87 431.0 113.5Q434 140 437 162L495 550H569L475 0H376L313 380Q309 408 305.5 439.5Q302 471 300 488Q299 471 295.0 439.5Q291 408 286 380L220 0Z" />
+    <path id="glyph124" d="M90 0V90L398 468H98V550H499V460L185 82H510V0Z" />
   </defs>
   <g clip-path="url(#clip0)">
     <rect x="0" y="64" width="1920" height="2" fill="var(--editor-divider, #181a1f)" />
   </g>
   <g clip-path="url(#clip1)">
     <rect x="0" y="0" width="1920" height="64" fill="var(--editor-background2, #21252b)" />
-    <g fill="#21252b" aria-label="5">
+    <g fill="var(--editor-background, #282c34)" aria-label="5">
       <use href="#glyph0" transform="translate(28 42) scale(0.032 -0.032)" />
     </g>
-    <g fill="#ffffff" aria-label="6">
+    <g fill="var(--editor-text, #b6becc)" aria-label="6">
       <use href="#glyph1" transform="translate(28 42) scale(0.032 -0.032)" />
     </g>
-    <g fill="#3771c8" aria-label="7">
+    <g fill="var(--editor-caret, #52b5ff)" aria-label="7">
       <use href="#glyph2" transform="translate(28 42) scale(0.032 -0.032)" />
     </g>
-    <g fill="#87aade" aria-label="8">
+    <g fill="var(--editor-dim, #4f5873)" aria-label="8">
       <use href="#glyph3" transform="translate(28 42) scale(0.032 -0.032)" />
     </g>
-    <g fill="#abc6ed" aria-label="9 ">
+    <g fill="var(--editor-text, #b6becc)" aria-label="9 ">
       <use href="#glyph4" transform="translate(28 42) scale(0.032 -0.032)" />
     </g>
     <rect x="836" y="14" width="2" height="36" fill="var(--editor-dim, #4f5873)" />
@@ -729,9 +727,9 @@
     <g fill="var(--editor-syntax-operator, #56b6c2)" aria-label="=">
       <use href="#glyph67" transform="translate(1171 311.5) scale(0.03 -0.03)" />
     </g>
-    <g fill="var(--editor-syntax-number, #db9d63)" aria-label=" 14.50">
+    <g fill="var(--editor-syntax-number, #db9d63)" aria-label=" 16.50">
       <use href="#glyph51" transform="translate(1207 311.5) scale(0.03 -0.03)" />
-      <use href="#glyph54" transform="translate(1225 311.5) scale(0.03 -0.03)" />
+      <use href="#glyph56" transform="translate(1225 311.5) scale(0.03 -0.03)" />
       <use href="#glyph84" transform="translate(1243 311.5) scale(0.03 -0.03)" />
       <use href="#glyph55" transform="translate(1261 311.5) scale(0.03 -0.03)" />
       <use href="#glyph60" transform="translate(1279 311.5) scale(0.03 -0.03)" />
@@ -1092,15 +1090,6 @@
   </g>
   <g clip-path="url(#clip25)" />
   <g clip-path="url(#clip27)">
-    <g fill="var(--editor-warn, #faa82f)" aria-label="!">
-      <use href="#glyph103" transform="translate(793.03125 1058) scale(0.032 -0.032)" />
-    </g>
-    <g fill="var(--editor-warn, #faa82f)" aria-label=" 2">
-      <use href="#glyph99" transform="translate(832.98438 1058) scale(0.03 -0.03)" />
-    </g>
-    <g fill="var(--editor-dim, #4f5873)" aria-label="   |   ">
-      <use href="#glyph96" transform="translate(871.6875 1058) scale(0.03 -0.03)" />
-    </g>
     <g fill="var(--editor-text, #b6becc)" aria-label="spaces: ">
       <use href="#glyph30" transform="translate(907.64062 1058) scale(0.03 -0.03)" />
       <use href="#glyph18" transform="translate(921.65625 1058) scale(0.03 -0.03)" />
@@ -1118,13 +1107,13 @@
       <use href="#glyph96" transform="translate(1054.34375 1058) scale(0.03 -0.03)" />
     </g>
     <g fill="var(--editor-text, #b6becc)" aria-label="g">
-      <use href="#glyph104" transform="translate(1090.29688 1058) scale(0.032 -0.032)" />
+      <use href="#glyph103" transform="translate(1090.29688 1058) scale(0.032 -0.032)" />
     </g>
     <g fill="var(--editor-dim, #4f5873)" aria-label="   |   ">
       <use href="#glyph96" transform="translate(1150.70312 1058) scale(0.03 -0.03)" />
     </g>
     <g fill="var(--editor-text, #b6becc)" aria-label="13">
-      <use href="#glyph105" transform="translate(1186.65625 1058) scale(0.03 -0.03)" />
+      <use href="#glyph104" transform="translate(1186.65625 1058) scale(0.03 -0.03)" />
       <use href="#glyph100" transform="translate(1199.64062 1058) scale(0.03 -0.03)" />
     </g>
     <g fill="var(--editor-text, #b6becc)" aria-label=" lines">
@@ -1136,7 +1125,7 @@
     </g>
     <g fill="var(--editor-text, #b6becc)" aria-label="      " />
     <g fill="var(--editor-text, #b6becc)" aria-label="UTF-8">
-      <use href="#glyph106" transform="translate(1335.46875 1058) scale(0.03 -0.03)" />
+      <use href="#glyph105" transform="translate(1335.46875 1058) scale(0.03 -0.03)" />
       <use href="#glyph29" transform="translate(1355.32812 1058) scale(0.03 -0.03)" />
       <use href="#glyph21" transform="translate(1370.84375 1058) scale(0.03 -0.03)" />
       <use href="#glyph13" transform="translate(1385.57812 1058) scale(0.03 -0.03)" />
@@ -1145,15 +1134,15 @@
     <g fill="var(--editor-text, #b6becc)" aria-label="" />
     <g fill="var(--editor-text, #b6becc)" aria-label="      " />
     <g fill="var(--editor-text, #b6becc)" aria-label="LF">
-      <use href="#glyph107" transform="translate(1461.92188 1058) scale(0.03 -0.03)" />
+      <use href="#glyph106" transform="translate(1461.92188 1058) scale(0.03 -0.03)" />
       <use href="#glyph21" transform="translate(1476.85938 1058) scale(0.03 -0.03)" />
     </g>
     <g fill="var(--editor-dim, #4f5873)" aria-label="   |   ">
       <use href="#glyph96" transform="translate(1515.45312 1058) scale(0.03 -0.03)" />
     </g>
     <g fill="var(--editor-text, #b6becc)" aria-label="INS">
-      <use href="#glyph108" transform="translate(1551.40625 1058) scale(0.03 -0.03)" />
-      <use href="#glyph109" transform="translate(1560.25 1058) scale(0.03 -0.03)" />
+      <use href="#glyph107" transform="translate(1551.40625 1058) scale(0.03 -0.03)" />
+      <use href="#glyph108" transform="translate(1560.25 1058) scale(0.03 -0.03)" />
       <use href="#glyph25" transform="translate(1580.73438 1058) scale(0.03 -0.03)" />
     </g>
     <g fill="var(--editor-dim, #4f5873)" aria-label="   |   ">
@@ -1167,28 +1156,28 @@
     </g>
     <g fill="var(--editor-dim, #4f5873)" aria-label="  " />
     <g fill="var(--editor-text, #b6becc)" aria-label="+">
-      <use href="#glyph110" transform="translate(1740.84375 1058) scale(0.03 -0.03)" />
+      <use href="#glyph109" transform="translate(1740.84375 1058) scale(0.03 -0.03)" />
     </g>
     <g fill="var(--editor-text, #b6becc)" aria-label="0">
-      <use href="#glyph111" transform="translate(1755.8125 1058) scale(0.03 -0.03)" />
+      <use href="#glyph110" transform="translate(1755.8125 1058) scale(0.03 -0.03)" />
     </g>
     <g fill="var(--editor-dim, #4f5873)" aria-label=" / ">
-      <use href="#glyph112" transform="translate(1780.5 1058) scale(0.03 -0.03)" />
+      <use href="#glyph111" transform="translate(1780.5 1058) scale(0.03 -0.03)" />
     </g>
     <g fill="var(--editor-diff_modify, #caad55)" aria-label="~">
-      <use href="#glyph113" transform="translate(1804.04688 1058) scale(0.03 -0.03)" />
+      <use href="#glyph112" transform="translate(1804.04688 1058) scale(0.03 -0.03)" />
     </g>
     <g fill="var(--editor-diff_modify, #caad55)" aria-label="1">
-      <use href="#glyph105" transform="translate(1818.6875 1058) scale(0.03 -0.03)" />
+      <use href="#glyph104" transform="translate(1818.6875 1058) scale(0.03 -0.03)" />
     </g>
     <g fill="var(--editor-dim, #4f5873)" aria-label=" / ">
-      <use href="#glyph112" transform="translate(1839.625 1058) scale(0.03 -0.03)" />
+      <use href="#glyph111" transform="translate(1839.625 1058) scale(0.03 -0.03)" />
     </g>
     <g fill="var(--editor-text, #b6becc)" aria-label="-">
       <use href="#glyph13" transform="translate(1863.17188 1058) scale(0.03 -0.03)" />
     </g>
     <g fill="var(--editor-text, #b6becc)" aria-label="0">
-      <use href="#glyph111" transform="translate(1875.26562 1058) scale(0.03 -0.03)" />
+      <use href="#glyph110" transform="translate(1875.26562 1058) scale(0.03 -0.03)" />
     </g>
     <g fill="var(--editor-error, #c7162b)" aria-label="" />
   </g>
@@ -1200,7 +1189,7 @@
   <g clip-path="url(#clip28)">
     <rect x="1017" y="515" width="480" height="53" fill="var(--editor-selection, #383d49)" />
     <g fill="var(--editor-accent, #ffffff)" aria-label="">
-      <use href="#glyph114" transform="translate(1045 566) scale(0.01465 -0.01465)" />
+      <use href="#glyph113" transform="translate(1045 566) scale(0.01465 -0.01465)" />
     </g>
     <g fill="var(--editor-text, #b6becc)" aria-label="Function">
       <use href="#glyph21" transform="translate(1351 552) scale(0.03 -0.03)" />
@@ -1227,7 +1216,7 @@
   </g>
   <g clip-path="url(#clip28)">
     <g fill="var(--editor-syntax-function, #5cb3fa)" aria-label="">
-      <use href="#glyph114" transform="translate(1045 619) scale(0.01465 -0.01465)" />
+      <use href="#glyph113" transform="translate(1045 619) scale(0.01465 -0.01465)" />
     </g>
     <g fill="var(--editor-dim, #4f5873)" aria-label="Function">
       <use href="#glyph21" transform="translate(1351 605) scale(0.03 -0.03)" />
@@ -1258,7 +1247,7 @@
   </g>
   <g clip-path="url(#clip28)">
     <g fill="var(--editor-syntax-function, #5cb3fa)" aria-label="">
-      <use href="#glyph114" transform="translate(1045 672) scale(0.01465 -0.01465)" />
+      <use href="#glyph113" transform="translate(1045 672) scale(0.01465 -0.01465)" />
     </g>
     <g fill="var(--editor-dim, #4f5873)" aria-label="Function">
       <use href="#glyph21" transform="translate(1351 658) scale(0.03 -0.03)" />
@@ -1289,7 +1278,7 @@
   </g>
   <g clip-path="url(#clip28)">
     <g fill="var(--editor-syntax-function, #5cb3fa)" aria-label="">
-      <use href="#glyph114" transform="translate(1045 725) scale(0.01465 -0.01465)" />
+      <use href="#glyph113" transform="translate(1045 725) scale(0.01465 -0.01465)" />
     </g>
     <g fill="var(--editor-dim, #4f5873)" aria-label="Function">
       <use href="#glyph21" transform="translate(1351 711) scale(0.03 -0.03)" />
@@ -1321,7 +1310,7 @@
   </g>
   <g clip-path="url(#clip28)">
     <g fill="var(--editor-syntax-function, #5cb3fa)" aria-label="">
-      <use href="#glyph114" transform="translate(1045 778) scale(0.01465 -0.01465)" />
+      <use href="#glyph113" transform="translate(1045 778) scale(0.01465 -0.01465)" />
     </g>
     <g fill="var(--editor-dim, #4f5873)" aria-label="Function">
       <use href="#glyph21" transform="translate(1351 764) scale(0.03 -0.03)" />
@@ -1348,9 +1337,9 @@
       <use href="#glyph35" transform="translate(1045 817) scale(0.032 -0.032)" />
     </g>
     <g fill="var(--editor-dim, #4f5873)" aria-label="keyword">
-      <use href="#glyph115" transform="translate(1354.46875 817) scale(0.03 -0.03)" />
+      <use href="#glyph114" transform="translate(1354.46875 817) scale(0.03 -0.03)" />
       <use href="#glyph22" transform="translate(1369.82812 817) scale(0.03 -0.03)" />
-      <use href="#glyph116" transform="translate(1386.17188 817) scale(0.03 -0.03)" />
+      <use href="#glyph115" transform="translate(1386.17188 817) scale(0.03 -0.03)" />
       <use href="#glyph28" transform="translate(1400.9375 817) scale(0.03 -0.03)" />
       <use href="#glyph16" transform="translate(1422.45312 817) scale(0.03 -0.03)" />
       <use href="#glyph20" transform="translate(1439.96875 817) scale(0.03 -0.03)" />
@@ -1368,15 +1357,15 @@
     <rect x="1017" y="833" width="480" height="2" fill="var(--editor-caret, #52b5ff)" />
     <rect x="1017" y="835" width="480" height="53" fill="var(--editor-background, #282c34)" />
     <g fill="var(--editor-accent, #ffffff)" aria-label="Items">
-      <use href="#glyph108" transform="translate(1045 870) scale(0.03 -0.03)" />
+      <use href="#glyph107" transform="translate(1045 870) scale(0.03 -0.03)" />
       <use href="#glyph15" transform="translate(1053.84375 870) scale(0.03 -0.03)" />
       <use href="#glyph22" transform="translate(1064.67188 870) scale(0.03 -0.03)" />
       <use href="#glyph5" transform="translate(1081.01562 870) scale(0.03 -0.03)" />
       <use href="#glyph30" transform="translate(1106.71875 870) scale(0.03 -0.03)" />
     </g>
     <g fill="var(--editor-accent, #ffffff)" aria-label="1/28">
-      <use href="#glyph105" transform="translate(1409.53125 870) scale(0.03 -0.03)" />
-      <use href="#glyph112" transform="translate(1422.51562 870) scale(0.03 -0.03)" />
+      <use href="#glyph104" transform="translate(1409.53125 870) scale(0.03 -0.03)" />
+      <use href="#glyph111" transform="translate(1422.51562 870) scale(0.03 -0.03)" />
       <use href="#glyph99" transform="translate(1438.10938 870) scale(0.03 -0.03)" />
       <use href="#glyph97" transform="translate(1452.95312 870) scale(0.03 -0.03)" />
     </g>
@@ -1496,89 +1485,56 @@
       <use href="#glyph92" transform="translate(1157.53125 628) scale(0.024 -0.024)" />
     </g>
     <g fill="var(--editor-syntax-operator, #56b6c2)" aria-label="  -&gt;">
-      <use href="#glyph117" transform="translate(422.8125 665) scale(0.024 -0.024)" />
-      <use href="#glyph118" transform="translate(437.21875 665) scale(0.024 -0.024)" />
+      <use href="#glyph116" transform="translate(422.8125 665) scale(0.024 -0.024)" />
+      <use href="#glyph117" transform="translate(437.21875 665) scale(0.024 -0.024)" />
     </g>
-    <g fill="var(--editor-syntax-normal, #abb2bf)" aria-label=" discounted_price: number">
-      <use href="#glyph75" transform="translate(466.03125 665) scale(0.024 -0.024)" />
-      <use href="#glyph72" transform="translate(480.4375 665) scale(0.024 -0.024)" />
-      <use href="#glyph76" transform="translate(494.84375 665) scale(0.024 -0.024)" />
-      <use href="#glyph63" transform="translate(509.25 665) scale(0.024 -0.024)" />
-      <use href="#glyph62" transform="translate(523.65625 665) scale(0.024 -0.024)" />
-      <use href="#glyph71" transform="translate(538.0625 665) scale(0.024 -0.024)" />
-      <use href="#glyph78" transform="translate(552.46875 665) scale(0.024 -0.024)" />
-      <use href="#glyph65" transform="translate(566.875 665) scale(0.024 -0.024)" />
-      <use href="#glyph69" transform="translate(581.28125 665) scale(0.024 -0.024)" />
-      <use href="#glyph75" transform="translate(595.6875 665) scale(0.024 -0.024)" />
-      <use href="#glyph90" transform="translate(610.09375 665) scale(0.024 -0.024)" />
-      <use href="#glyph74" transform="translate(624.5 665) scale(0.024 -0.024)" />
-      <use href="#glyph68" transform="translate(638.90625 665) scale(0.024 -0.024)" />
-      <use href="#glyph72" transform="translate(653.3125 665) scale(0.024 -0.024)" />
-      <use href="#glyph63" transform="translate(667.71875 665) scale(0.024 -0.024)" />
-      <use href="#glyph69" transform="translate(682.125 665) scale(0.024 -0.024)" />
-      <use href="#glyph94" transform="translate(696.53125 665) scale(0.024 -0.024)" />
-      <use href="#glyph78" transform="translate(725.34375 665) scale(0.024 -0.024)" />
-      <use href="#glyph71" transform="translate(739.75 665) scale(0.024 -0.024)" />
-      <use href="#glyph79" transform="translate(754.15625 665) scale(0.024 -0.024)" />
-      <use href="#glyph81" transform="translate(768.5625 665) scale(0.024 -0.024)" />
-      <use href="#glyph69" transform="translate(782.96875 665) scale(0.024 -0.024)" />
-      <use href="#glyph68" transform="translate(797.375 665) scale(0.024 -0.024)" />
+    <g fill="var(--editor-syntax-normal, #abb2bf)" aria-label=" number">
+      <use href="#glyph78" transform="translate(466.03125 665) scale(0.024 -0.024)" />
+      <use href="#glyph71" transform="translate(480.4375 665) scale(0.024 -0.024)" />
+      <use href="#glyph79" transform="translate(494.84375 665) scale(0.024 -0.024)" />
+      <use href="#glyph81" transform="translate(509.25 665) scale(0.024 -0.024)" />
+      <use href="#glyph69" transform="translate(523.65625 665) scale(0.024 -0.024)" />
+      <use href="#glyph68" transform="translate(538.0625 665) scale(0.024 -0.024)" />
     </g>
-    <g fill="var(--editor-text, #b6becc)" aria-label="Apply">
-      <use href="#glyph119" transform="translate(366 786) scale(0.024 -0.024)" />
-      <use href="#glyph74" transform="translate(380.40625 786) scale(0.024 -0.024)" />
-      <use href="#glyph74" transform="translate(394.8125 786) scale(0.024 -0.024)" />
-      <use href="#glyph61" transform="translate(409.21875 786) scale(0.024 -0.024)" />
-      <use href="#glyph120" transform="translate(423.625 786) scale(0.024 -0.024)" />
-    </g>
-    <g fill="var(--editor-text, #b6becc)" aria-label=" " />
-    <g fill="var(--editor-text, #b6becc)" aria-label="a">
+    <g fill="var(--editor-text, #b6becc)" aria-label="Calculate">
+      <use href="#glyph118" transform="translate(366 786) scale(0.024 -0.024)" />
+      <use href="#glyph64" transform="translate(380.40625 786) scale(0.024 -0.024)" />
+      <use href="#glyph61" transform="translate(394.8125 786) scale(0.024 -0.024)" />
+      <use href="#glyph63" transform="translate(409.21875 786) scale(0.024 -0.024)" />
+      <use href="#glyph71" transform="translate(423.625 786) scale(0.024 -0.024)" />
+      <use href="#glyph61" transform="translate(438.03125 786) scale(0.024 -0.024)" />
       <use href="#glyph64" transform="translate(452.4375 786) scale(0.024 -0.024)" />
-    </g>
-    <g fill="var(--editor-text, #b6becc)" aria-label=" " />
-    <g fill="var(--editor-text, #b6becc)" aria-label="percentage">
-      <use href="#glyph74" transform="translate(481.25 786) scale(0.024 -0.024)" />
-      <use href="#glyph69" transform="translate(495.65625 786) scale(0.024 -0.024)" />
-      <use href="#glyph68" transform="translate(510.0625 786) scale(0.024 -0.024)" />
-      <use href="#glyph63" transform="translate(524.46875 786) scale(0.024 -0.024)" />
-      <use href="#glyph69" transform="translate(538.875 786) scale(0.024 -0.024)" />
-      <use href="#glyph78" transform="translate(553.28125 786) scale(0.024 -0.024)" />
-      <use href="#glyph65" transform="translate(567.6875 786) scale(0.024 -0.024)" />
-      <use href="#glyph64" transform="translate(582.09375 786) scale(0.024 -0.024)" />
-      <use href="#glyph66" transform="translate(596.5 786) scale(0.024 -0.024)" />
-      <use href="#glyph69" transform="translate(610.90625 786) scale(0.024 -0.024)" />
-    </g>
-    <g fill="var(--editor-text, #b6becc)" aria-label=" " />
-    <g fill="var(--editor-text, #b6becc)" aria-label="discount">
-      <use href="#glyph75" transform="translate(639.71875 786) scale(0.024 -0.024)" />
-      <use href="#glyph72" transform="translate(654.125 786) scale(0.024 -0.024)" />
-      <use href="#glyph76" transform="translate(668.53125 786) scale(0.024 -0.024)" />
-      <use href="#glyph63" transform="translate(682.9375 786) scale(0.024 -0.024)" />
-      <use href="#glyph62" transform="translate(697.34375 786) scale(0.024 -0.024)" />
-      <use href="#glyph71" transform="translate(711.75 786) scale(0.024 -0.024)" />
-      <use href="#glyph78" transform="translate(726.15625 786) scale(0.024 -0.024)" />
-      <use href="#glyph65" transform="translate(740.5625 786) scale(0.024 -0.024)" />
-    </g>
-    <g fill="var(--editor-text, #b6becc)" aria-label=" " />
-    <g fill="var(--editor-text, #b6becc)" aria-label="to">
-      <use href="#glyph65" transform="translate(769.375 786) scale(0.024 -0.024)" />
-      <use href="#glyph62" transform="translate(783.78125 786) scale(0.024 -0.024)" />
+      <use href="#glyph65" transform="translate(466.84375 786) scale(0.024 -0.024)" />
+      <use href="#glyph69" transform="translate(481.25 786) scale(0.024 -0.024)" />
     </g>
     <g fill="var(--editor-text, #b6becc)" aria-label=" " />
     <g fill="var(--editor-text, #b6becc)" aria-label="a">
-      <use href="#glyph64" transform="translate(812.59375 786) scale(0.024 -0.024)" />
+      <use href="#glyph64" transform="translate(510.0625 786) scale(0.024 -0.024)" />
+    </g>
+    <g fill="var(--editor-text, #b6becc)" aria-label=" " />
+    <g fill="var(--editor-text, #b6becc)" aria-label="discounted">
+      <use href="#glyph75" transform="translate(538.875 786) scale(0.024 -0.024)" />
+      <use href="#glyph72" transform="translate(553.28125 786) scale(0.024 -0.024)" />
+      <use href="#glyph76" transform="translate(567.6875 786) scale(0.024 -0.024)" />
+      <use href="#glyph63" transform="translate(582.09375 786) scale(0.024 -0.024)" />
+      <use href="#glyph62" transform="translate(596.5 786) scale(0.024 -0.024)" />
+      <use href="#glyph71" transform="translate(610.90625 786) scale(0.024 -0.024)" />
+      <use href="#glyph78" transform="translate(625.3125 786) scale(0.024 -0.024)" />
+      <use href="#glyph65" transform="translate(639.71875 786) scale(0.024 -0.024)" />
+      <use href="#glyph69" transform="translate(654.125 786) scale(0.024 -0.024)" />
+      <use href="#glyph75" transform="translate(668.53125 786) scale(0.024 -0.024)" />
     </g>
     <g fill="var(--editor-text, #b6becc)" aria-label=" " />
     <g fill="var(--editor-text, #b6becc)" aria-label="price.">
-      <use href="#glyph74" transform="translate(841.40625 786) scale(0.024 -0.024)" />
-      <use href="#glyph68" transform="translate(855.8125 786) scale(0.024 -0.024)" />
-      <use href="#glyph72" transform="translate(870.21875 786) scale(0.024 -0.024)" />
-      <use href="#glyph63" transform="translate(884.625 786) scale(0.024 -0.024)" />
-      <use href="#glyph69" transform="translate(899.03125 786) scale(0.024 -0.024)" />
-      <use href="#glyph84" transform="translate(913.4375 786) scale(0.024 -0.024)" />
+      <use href="#glyph74" transform="translate(697.34375 786) scale(0.024 -0.024)" />
+      <use href="#glyph68" transform="translate(711.75 786) scale(0.024 -0.024)" />
+      <use href="#glyph72" transform="translate(726.15625 786) scale(0.024 -0.024)" />
+      <use href="#glyph63" transform="translate(740.5625 786) scale(0.024 -0.024)" />
+      <use href="#glyph69" transform="translate(754.96875 786) scale(0.024 -0.024)" />
+      <use href="#glyph84" transform="translate(769.375 786) scale(0.024 -0.024)" />
     </g>
     <g fill="var(--editor-text, #b6becc)" aria-label="@">
-      <use href="#glyph121" transform="translate(366 851) scale(0.024 -0.024)" />
+      <use href="#glyph119" transform="translate(366 851) scale(0.024 -0.024)" />
     </g>
     <g fill="var(--editor-text, #b6becc)" aria-label="param">
       <use href="#glyph74" transform="translate(380.40625 851) scale(0.024 -0.024)" />
@@ -1597,11 +1553,11 @@
     </g>
     <g fill="var(--editor-text, #b6becc)" aria-label=" " />
     <g fill="var(--editor-text, #b6becc)" aria-label="—">
-      <use href="#glyph122" transform="translate(553.28125 851) scale(0.024 -0.024)" />
+      <use href="#glyph120" transform="translate(553.28125 851) scale(0.024 -0.024)" />
     </g>
     <g fill="var(--editor-text, #b6becc)" aria-label=" " />
     <g fill="var(--editor-text, #b6becc)" aria-label="Original">
-      <use href="#glyph123" transform="translate(582.09375 851) scale(0.024 -0.024)" />
+      <use href="#glyph121" transform="translate(582.09375 851) scale(0.024 -0.024)" />
       <use href="#glyph68" transform="translate(596.5 851) scale(0.024 -0.024)" />
       <use href="#glyph72" transform="translate(610.90625 851) scale(0.024 -0.024)" />
       <use href="#glyph66" transform="translate(625.3125 851) scale(0.024 -0.024)" />
@@ -1611,16 +1567,15 @@
       <use href="#glyph61" transform="translate(682.9375 851) scale(0.024 -0.024)" />
     </g>
     <g fill="var(--editor-text, #b6becc)" aria-label=" " />
-    <g fill="var(--editor-text, #b6becc)" aria-label="price.">
+    <g fill="var(--editor-text, #b6becc)" aria-label="price">
       <use href="#glyph74" transform="translate(711.75 851) scale(0.024 -0.024)" />
       <use href="#glyph68" transform="translate(726.15625 851) scale(0.024 -0.024)" />
       <use href="#glyph72" transform="translate(740.5625 851) scale(0.024 -0.024)" />
       <use href="#glyph63" transform="translate(754.96875 851) scale(0.024 -0.024)" />
       <use href="#glyph69" transform="translate(769.375 851) scale(0.024 -0.024)" />
-      <use href="#glyph84" transform="translate(783.78125 851) scale(0.024 -0.024)" />
     </g>
     <g fill="var(--editor-text, #b6becc)" aria-label="@">
-      <use href="#glyph121" transform="translate(366 916) scale(0.024 -0.024)" />
+      <use href="#glyph119" transform="translate(366 916) scale(0.024 -0.024)" />
     </g>
     <g fill="var(--editor-text, #b6becc)" aria-label="param">
       <use href="#glyph74" transform="translate(380.40625 916) scale(0.024 -0.024)" />
@@ -1638,11 +1593,11 @@
     </g>
     <g fill="var(--editor-text, #b6becc)" aria-label=" " />
     <g fill="var(--editor-text, #b6becc)" aria-label="—">
-      <use href="#glyph122" transform="translate(538.875 916) scale(0.024 -0.024)" />
+      <use href="#glyph120" transform="translate(538.875 916) scale(0.024 -0.024)" />
     </g>
     <g fill="var(--editor-text, #b6becc)" aria-label=" " />
     <g fill="var(--editor-text, #b6becc)" aria-label="Discount">
-      <use href="#glyph124" transform="translate(567.6875 916) scale(0.024 -0.024)" />
+      <use href="#glyph122" transform="translate(567.6875 916) scale(0.024 -0.024)" />
       <use href="#glyph72" transform="translate(582.09375 916) scale(0.024 -0.024)" />
       <use href="#glyph76" transform="translate(596.5 916) scale(0.024 -0.024)" />
       <use href="#glyph63" transform="translate(610.90625 916) scale(0.024 -0.024)" />
@@ -1656,14 +1611,14 @@
       <use href="#glyph81" transform="translate(697.34375 916) scale(0.024 -0.024)" />
       <use href="#glyph69" transform="translate(711.75 916) scale(0.024 -0.024)" />
       <use href="#glyph65" transform="translate(726.15625 916) scale(0.024 -0.024)" />
-      <use href="#glyph125" transform="translate(740.5625 916) scale(0.024 -0.024)" />
+      <use href="#glyph123" transform="translate(740.5625 916) scale(0.024 -0.024)" />
       <use href="#glyph69" transform="translate(754.96875 916) scale(0.024 -0.024)" />
       <use href="#glyph69" transform="translate(769.375 916) scale(0.024 -0.024)" />
       <use href="#glyph78" transform="translate(783.78125 916) scale(0.024 -0.024)" />
     </g>
     <g fill="var(--editor-text, #b6becc)" aria-label=" " />
     <g fill="var(--editor-text, #b6becc)" aria-label="zero">
-      <use href="#glyph126" transform="translate(812.59375 916) scale(0.024 -0.024)" />
+      <use href="#glyph124" transform="translate(812.59375 916) scale(0.024 -0.024)" />
       <use href="#glyph69" transform="translate(827 916) scale(0.024 -0.024)" />
       <use href="#glyph68" transform="translate(841.40625 916) scale(0.024 -0.024)" />
       <use href="#glyph62" transform="translate(855.8125 916) scale(0.024 -0.024)" />
@@ -1674,20 +1629,19 @@
       <use href="#glyph78" transform="translate(899.03125 916) scale(0.024 -0.024)" />
       <use href="#glyph75" transform="translate(913.4375 916) scale(0.024 -0.024)" />
     </g>
-    <g fill="var(--editor-text, #b6becc)" aria-label="one.">
+    <g fill="var(--editor-text, #b6becc)" aria-label="one">
       <use href="#glyph62" transform="translate(366 953) scale(0.024 -0.024)" />
       <use href="#glyph78" transform="translate(380.40625 953) scale(0.024 -0.024)" />
       <use href="#glyph69" transform="translate(394.8125 953) scale(0.024 -0.024)" />
-      <use href="#glyph84" transform="translate(409.21875 953) scale(0.024 -0.024)" />
     </g>
   </g>
   <g clip-path="url(#clip0)">
     <rect x="338" y="983" width="507" height="8" fill="var(--editor-scrollbar, #4f5873)" />
   </g>
   <g clip-path="url(#clip0)">
-    <rect x="0" y="0" width="1920" height="2" fill="var(--editor-caret, #52b5ff)" />
-    <rect x="0" y="1078" width="1920" height="2" fill="var(--editor-caret, #52b5ff)" />
-    <rect x="0" y="2" width="2" height="1076" fill="var(--editor-caret, #52b5ff)" />
-    <rect x="1918" y="2" width="2" height="1076" fill="var(--editor-caret, #52b5ff)" />
+    <rect x="0" y="0" width="1920" height="4" fill="var(--editor-caret, #52b5ff)" />
+    <rect x="0" y="1076" width="1920" height="4" fill="var(--editor-caret, #52b5ff)" />
+    <rect x="0" y="4" width="4" height="1072" fill="var(--editor-caret, #52b5ff)" />
+    <rect x="1916" y="4" width="4" height="1072" fill="var(--editor-caret, #52b5ff)" />
   </g>
 </svg>

@@ -60,6 +60,8 @@ core.add_thread(function()
       return {role = names[value], rgba = {value[1], value[2], value[3], value[4] or 255}}
     end
     local operations, originals = {}, {}
+    local logo_roles = { ["5"] = "background", ["6"] = "text", ["7"] = "caret", ["8"] = "dim", ["9 "] = "text" }
+    local captured_logo = {}
     local function wrap(name, callback)
       originals[name] = renderer[name]
       renderer[name] = function(...)
@@ -78,6 +80,11 @@ core.add_thread(function()
     end)
     wrap("draw_text", function(font, text, x, y, fill, tab)
       text = tostring(text)
+      if font == style.icon_font and y < core.title_view.size.y and logo_roles[text] then
+        local role = logo_roles[text]
+        assert(fill == style[role] and names[fill] == role, "TitleView logo must use style." .. role)
+        captured_logo[text] = true
+      end
       local glyphs = {}
       for index, codepoint in utf8.codes(text) do
         glyphs[#glyphs + 1] = {codepoint, font:get_width(text:sub(1, index - 1), tab)}
@@ -92,6 +99,9 @@ core.add_thread(function()
     core.redraw = true
     core.step(0)
     for name, original in pairs(originals) do renderer[name] = original end
+    for glyph in pairs(logo_roles) do
+      assert(captured_logo[glyph], "Missing TitleView logo glyph " .. glyph)
+    end
     local width, height = core.window:get_size()
     assert(width == 1920 and height == 1080 and SCALE == 2)
     assert(renderer.to_canvas(core.window, 0, 0, width, height):save_image(output .. "/reference.png"))
