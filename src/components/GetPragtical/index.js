@@ -10,6 +10,11 @@ const COMMUNITY_PORTS = [
     author: 'George "walkero" Sokianos',
     url: 'https://ko-fi.com/post/Pragtical-is-coming-to-AmigaOS-4-and-MorphOS-Y8P523M05B',
   },
+  {
+    system: 'AROS (Raspberry Pi / x86_64)',
+    author: 'Tomasz Staniak',
+    url: 'https://github.com/tomaszstaniak/aros-pragtical/releases',
+  },
 ];
 
 function GetDownloadsMap(version) {
