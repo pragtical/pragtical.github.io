@@ -8,7 +8,7 @@ const COMMUNITY_PORTS = [
   {
     system: 'AmigaOS 4 / MorphOS',
     author: 'George "walkero" Sokianos',
-    url: 'https://ko-fi.com/post/Pragtical-is-coming-to-AmigaOS-4-and-MorphOS-Y8P523M05B',
+    url: 'https://pms.walkero.gr/projects/pragtical-port/files',
   },
   {
     system: 'AROS (Raspberry Pi / x86_64)',
